@@ -1,0 +1,1 @@
+# Karnaugh_M0405141025_Naila-Fadilla-Stevhany-Lestari
